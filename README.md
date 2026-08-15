@@ -152,4 +152,4 @@ That framing is more defensible than simply calling it “a cool mesh demo.”
 
 ---
 
-If you want, I can also generate a sharper 90-second pitch script and a final four-slide judge deck for this version. 
+
