@@ -148,6 +148,3 @@ This project is best positioned as a prototype for secure distributed sensor com
 - disaster-response networks
 - critical infrastructure perimeter monitoring
 
-
-
-
