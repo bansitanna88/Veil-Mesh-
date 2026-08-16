@@ -148,3 +148,7 @@ This project is best positioned as a prototype for secure distributed sensor com
 - disaster-response networks
 - critical infrastructure perimeter monitoring
 
+That framing is more defensible than simply calling it “a cool mesh demo.”
+
+
+
