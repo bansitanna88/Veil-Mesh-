@@ -1,6 +1,9 @@
+
 import os
 import cv2
 from ultralytics import YOLO
+import sys
+
 
 class VisionSensor:
     def __init__(self, video_path: str = "sample.mp4"):

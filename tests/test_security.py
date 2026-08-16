@@ -1,6 +1,7 @@
 from core.crypto import MeshCrypto, build_demo_keyring
 
 
+
 def test_signed_envelope_round_trip_and_verification():
     keyring = build_demo_keyring()
     sender_crypto = MeshCrypto(keyring["node-1"], "node-1")

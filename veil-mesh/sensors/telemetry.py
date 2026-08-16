@@ -1,7 +1,18 @@
 import os
 import pandas as pd
 import numpy as np
+
 from sklearn.ensemble import IsolationForest
+import sys
+sys.path.append("veil-mesh")
+
+from sensors import telemetry, vision
+
+def test_telemetry_import():
+    assert telemetry is not None
+
+def test_vision_import():
+    assert vision is not None
 
 class TelemetrySensor:
     def __init__(self, csv_path: str = "synthetic_sensors.csv"):
